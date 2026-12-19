@@ -1,3 +1,6 @@
 {
-  "_comment": "Fork-level overrides. Upstream ships defaults at project-config.defaults.json — override specific keys here. See docs/project-config.md for the full schema."
+  "_comment": "Fork-level overrides. Upstream ships defaults at project-config.defaults.json — override specific keys here. See docs/project-config.md for the full schema.",
+  "ui_paths_exclude": [
+    "^lib/"
+  ]
 }
