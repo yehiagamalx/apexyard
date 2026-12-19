@@ -62,6 +62,21 @@ projects:
       - limesurvey
     ticket_prefix: GH
 
+  - name: ari-newsletter-sync
+    repo: yehiagamalx/ari-newsletter-sync
+    workspace: workspace/ari-newsletter-sync
+    docs: projects/ari-newsletter-sync
+    status: active
+    tier: P1
+    roles:
+      - tech-lead
+      - backend-engineer
+    tags:
+      - wordpress
+      - plugin
+      - mailjet
+    ticket_prefix: GH
+
 defaults:
   status: active
   tier: P1
